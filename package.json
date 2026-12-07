@@ -7,7 +7,7 @@
   "icon": "images/logo.png",
   "preview": false,
   "engines": {
-    "vscode": "^1.145.0"
+    "vscode": "^1.146.0"
   },
   "repository": "https://github.com/mediaclip/mediaclip-library-vscode",
   "categories": [
@@ -49,20 +49,20 @@
   },
   "dependencies": {
     "@mediaclip/dependency-injection": "^1.0.6",
-    "fast-xml-parser": "^5.12.0"
+    "fast-xml-parser": "^5.12.1"
   },
   "devDependencies": {
     "@types/mocha": "^10.0.10",
     "@types/node": "26.x",
-    "@types/vscode": "1.145.0",
-    "@typescript-eslint/eslint-plugin": "8.72.1",
-    "@typescript-eslint/parser": "^8.72.1",
+    "@types/vscode": "1.146.0",
+    "@typescript-eslint/eslint-plugin": "8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
     "@vscode/test-cli": "^0.0.15",
     "@vscode/test-electron": "^3.1.0",
     "esbuild": "^0.28.2",
-    "eslint": "^10.14.0",
+    "eslint": "^10.16.0",
     "npm-run-all": "^4.1.5",
     "typescript": "^6.0.3",
-    "@vscode/vsce": "^4.1.0"
+    "@vscode/vsce": "^4.1.1"
   }
 }
